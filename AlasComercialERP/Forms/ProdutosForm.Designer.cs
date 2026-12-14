@@ -220,7 +220,7 @@ namespace AlasComercialERP.Forms
             this.lblPrecoVenda.Name = "lblPrecoVenda";
             this.lblPrecoVenda.Size = new System.Drawing.Size(102, 17);
             this.lblPrecoVenda.TabIndex = 7;
-            this.lblPrecoVenda.Text = "Preco de Venda";
+            this.lblPrecoVenda.Text = "Preço de venda";
             // 
             // numPrecoCusto
             // 
@@ -247,7 +247,7 @@ namespace AlasComercialERP.Forms
             this.lblPrecoCusto.Name = "lblPrecoCusto";
             this.lblPrecoCusto.Size = new System.Drawing.Size(100, 17);
             this.lblPrecoCusto.TabIndex = 5;
-            this.lblPrecoCusto.Text = "Preco de Custo";
+            this.lblPrecoCusto.Text = "Preço de custo";
             // 
             // txtDescricao
             // 
@@ -268,7 +268,7 @@ namespace AlasComercialERP.Forms
             this.lblDescricao.Name = "lblDescricao";
             this.lblDescricao.Size = new System.Drawing.Size(65, 17);
             this.lblDescricao.TabIndex = 3;
-            this.lblDescricao.Text = "Descricao";
+            this.lblDescricao.Text = "Descrição";
             // 
             // txtNome
             // 
@@ -298,7 +298,7 @@ namespace AlasComercialERP.Forms
             this.lblDadosProduto.Name = "lblDadosProduto";
             this.lblDadosProduto.Size = new System.Drawing.Size(134, 20);
             this.lblDadosProduto.TabIndex = 0;
-            this.lblDadosProduto.Text = "Dados do Produto";
+            this.lblDadosProduto.Text = "Novo produto";
             // 
             // gridPanel
             // 
@@ -340,7 +340,7 @@ namespace AlasComercialERP.Forms
             this.lblListaProdutos.Name = "lblListaProdutos";
             this.lblListaProdutos.Size = new System.Drawing.Size(158, 20);
             this.lblListaProdutos.TabIndex = 0;
-            this.lblListaProdutos.Text = "Produtos Cadastrados";
+            this.lblListaProdutos.Text = "Produtos cadastrados";
             // 
             // actionPanel
             // 
@@ -377,7 +377,7 @@ namespace AlasComercialERP.Forms
             this.btnListar.Name = "btnListar";
             this.btnListar.Size = new System.Drawing.Size(101, 44);
             this.btnListar.TabIndex = 4;
-            this.btnListar.Text = "Listar";
+            this.btnListar.Text = "Atualizar";
             this.btnListar.UseVisualStyleBackColor = true;
             // 
             // btnExcluir
