@@ -145,7 +145,7 @@ namespace AlasComercialERP.Forms
             this.txtEndereco.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtEndereco.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtEndereco.Location = new System.Drawing.Point(21, 278);
+            this.txtEndereco.Location = new System.Drawing.Point(21, 292);
             this.txtEndereco.Multiline = true;
             this.txtEndereco.Name = "txtEndereco";
             this.txtEndereco.Size = new System.Drawing.Size(294, 80);
@@ -155,18 +155,18 @@ namespace AlasComercialERP.Forms
             // 
             this.lblEndereco.AutoSize = true;
             this.lblEndereco.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblEndereco.Location = new System.Drawing.Point(18, 258);
+            this.lblEndereco.Location = new System.Drawing.Point(18, 272);
             this.lblEndereco.Name = "lblEndereco";
             this.lblEndereco.Size = new System.Drawing.Size(62, 17);
             this.lblEndereco.TabIndex = 9;
-            this.lblEndereco.Text = "Endereco";
+            this.lblEndereco.Text = "Endereço";
             // 
             // txtEmail
             // 
             this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtEmail.Location = new System.Drawing.Point(21, 219);
+            this.txtEmail.Location = new System.Drawing.Point(21, 233);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(294, 25);
             this.txtEmail.TabIndex = 8;
@@ -175,18 +175,18 @@ namespace AlasComercialERP.Forms
             // 
             this.lblEmail.AutoSize = true;
             this.lblEmail.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblEmail.Location = new System.Drawing.Point(18, 199);
+            this.lblEmail.Location = new System.Drawing.Point(18, 213);
             this.lblEmail.Name = "lblEmail";
             this.lblEmail.Size = new System.Drawing.Size(42, 17);
             this.lblEmail.TabIndex = 7;
-            this.lblEmail.Text = "Email";
+            this.lblEmail.Text = "E-mail";
             // 
             // txtTelefone
             // 
             this.txtTelefone.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtTelefone.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtTelefone.Location = new System.Drawing.Point(21, 160);
+            this.txtTelefone.Location = new System.Drawing.Point(21, 174);
             this.txtTelefone.Name = "txtTelefone";
             this.txtTelefone.Size = new System.Drawing.Size(294, 25);
             this.txtTelefone.TabIndex = 6;
@@ -195,7 +195,7 @@ namespace AlasComercialERP.Forms
             // 
             this.lblTelefone.AutoSize = true;
             this.lblTelefone.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblTelefone.Location = new System.Drawing.Point(18, 140);
+            this.lblTelefone.Location = new System.Drawing.Point(18, 154);
             this.lblTelefone.Name = "lblTelefone";
             this.lblTelefone.Size = new System.Drawing.Size(61, 17);
             this.lblTelefone.TabIndex = 5;
@@ -206,7 +206,7 @@ namespace AlasComercialERP.Forms
             this.txtCpfCnpj.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtCpfCnpj.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtCpfCnpj.Location = new System.Drawing.Point(21, 101);
+            this.txtCpfCnpj.Location = new System.Drawing.Point(21, 115);
             this.txtCpfCnpj.Name = "txtCpfCnpj";
             this.txtCpfCnpj.Size = new System.Drawing.Size(294, 25);
             this.txtCpfCnpj.TabIndex = 4;
@@ -215,7 +215,7 @@ namespace AlasComercialERP.Forms
             // 
             this.lblCpfCnpj.AutoSize = true;
             this.lblCpfCnpj.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblCpfCnpj.Location = new System.Drawing.Point(18, 81);
+            this.lblCpfCnpj.Location = new System.Drawing.Point(18, 95);
             this.lblCpfCnpj.Name = "lblCpfCnpj";
             this.lblCpfCnpj.Size = new System.Drawing.Size(65, 17);
             this.lblCpfCnpj.TabIndex = 3;
@@ -226,7 +226,7 @@ namespace AlasComercialERP.Forms
             this.txtNome.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtNome.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtNome.Location = new System.Drawing.Point(21, 43);
+            this.txtNome.Location = new System.Drawing.Point(21, 57);
             this.txtNome.Name = "txtNome";
             this.txtNome.Size = new System.Drawing.Size(294, 25);
             this.txtNome.TabIndex = 2;
@@ -235,7 +235,7 @@ namespace AlasComercialERP.Forms
             // 
             this.lblNome.AutoSize = true;
             this.lblNome.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblNome.Location = new System.Drawing.Point(18, 23);
+            this.lblNome.Location = new System.Drawing.Point(18, 37);
             this.lblNome.Name = "lblNome";
             this.lblNome.Size = new System.Drawing.Size(44, 17);
             this.lblNome.TabIndex = 1;
@@ -243,14 +243,14 @@ namespace AlasComercialERP.Forms
             // 
             // lblDadosCliente
             // 
-            this.lblDadosCliente.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.lblDadosCliente.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)));
             this.lblDadosCliente.AutoSize = true;
             this.lblDadosCliente.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblDadosCliente.Location = new System.Drawing.Point(17, 388);
+            this.lblDadosCliente.Location = new System.Drawing.Point(17, 12);
             this.lblDadosCliente.Name = "lblDadosCliente";
             this.lblDadosCliente.Size = new System.Drawing.Size(125, 20);
             this.lblDadosCliente.TabIndex = 0;
-            this.lblDadosCliente.Text = "Dados do Cliente";
+            this.lblDadosCliente.Text = "Novo cliente";
             // 
             // gridPanel
             // 
@@ -291,7 +291,7 @@ namespace AlasComercialERP.Forms
             this.lblListaClientes.Name = "lblListaClientes";
             this.lblListaClientes.Size = new System.Drawing.Size(133, 20);
             this.lblListaClientes.TabIndex = 0;
-            this.lblListaClientes.Text = "Clientes Cadastrados";
+            this.lblListaClientes.Text = "Clientes cadastrados";
             // 
             // actionPanel
             // 
@@ -328,7 +328,7 @@ namespace AlasComercialERP.Forms
             this.btnListar.Name = "btnListar";
             this.btnListar.Size = new System.Drawing.Size(101, 44);
             this.btnListar.TabIndex = 4;
-            this.btnListar.Text = "Listar";
+            this.btnListar.Text = "Atualizar";
             this.btnListar.UseVisualStyleBackColor = true;
             // 
             // btnExcluir
