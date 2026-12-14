@@ -12,6 +12,7 @@ namespace AlasComercialERP.Forms
         private readonly TextBox usuarioTextBox;
         private readonly TextBox senhaTextBox;
         private readonly Label erroLabel;
+        private readonly Label capsLockLabel;
         private readonly Button entrarButton;
 
         public LoginForm()
@@ -26,7 +27,7 @@ namespace AlasComercialERP.Forms
             Text = "Login - Alas Comercial ERP";
             StartPosition = FormStartPosition.CenterScreen;
             FormBorderStyle = FormBorderStyle.FixedDialog;
-            ClientSize = new Size(430, 330);
+            ClientSize = new Size(430, 380);
             MinimumSize = Size;
             MaximumSize = Size;
             MaximizeBox = false;
@@ -39,14 +40,16 @@ namespace AlasComercialERP.Forms
                 Padding = new Padding(34, 26, 34, 26),
                 BackColor = UiTema.Background,
                 ColumnCount = 1,
-                RowCount = 7
+                RowCount = 9
             };
-            container.RowStyles.Add(new RowStyle(SizeType.Absolute, 54F));
+            container.RowStyles.Add(new RowStyle(SizeType.Absolute, 44F));
+            container.RowStyles.Add(new RowStyle(SizeType.Absolute, 30F));
             container.RowStyles.Add(new RowStyle(SizeType.Absolute, 24F));
             container.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
             container.RowStyles.Add(new RowStyle(SizeType.Absolute, 24F));
             container.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
-            container.RowStyles.Add(new RowStyle(SizeType.Absolute, 34F));
+            container.RowStyles.Add(new RowStyle(SizeType.Absolute, 22F));
+            container.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
             container.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
 
             var tituloLabel = new Label
@@ -55,22 +58,43 @@ namespace AlasComercialERP.Forms
                 Text = "Alas Comercial ERP",
                 Font = UiTema.TitleFont(21F),
                 ForeColor = UiTema.Text,
+                TextAlign = ContentAlignment.BottomLeft
+            };
+
+            var subtituloLabel = new Label
+            {
+                Dock = DockStyle.Fill,
+                Text = "Entre com seu usuário e senha para continuar.",
+                Font = UiTema.BodyFont(10F),
+                ForeColor = UiTema.MutedText,
                 TextAlign = ContentAlignment.MiddleLeft
             };
 
-            var usuarioLabel = CriarLabel("Usuario");
+            var usuarioLabel = CriarLabel("Usuário");
             usuarioTextBox = CriarTextBox();
 
             var senhaLabel = CriarLabel("Senha");
             senhaTextBox = CriarTextBox();
             senhaTextBox.UseSystemPasswordChar = true;
+            senhaTextBox.KeyUp += (s, e) => AtualizarAvisoCapsLock();
+            senhaTextBox.Enter += (s, e) => AtualizarAvisoCapsLock();
+            senhaTextBox.Leave += (s, e) => capsLockLabel.Text = string.Empty;
+
+            capsLockLabel = new Label
+            {
+                Dock = DockStyle.Fill,
+                Font = UiTema.BodyFont(9F),
+                ForeColor = UiTema.Warning,
+                TextAlign = ContentAlignment.TopLeft
+            };
 
             erroLabel = new Label
             {
                 Dock = DockStyle.Fill,
                 Font = UiTema.BodyFont(9.5F),
-                ForeColor = Color.FromArgb(185, 28, 28),
-                TextAlign = ContentAlignment.MiddleLeft
+                ForeColor = UiTema.Danger,
+                TextAlign = ContentAlignment.MiddleLeft,
+                AutoEllipsis = true
             };
 
             var botoesPanel = new FlowLayoutPanel
@@ -86,6 +110,7 @@ namespace AlasComercialERP.Forms
 
             var cancelarButton = CriarBotao("Cancelar");
             cancelarButton.DialogResult = DialogResult.Cancel;
+            UiTema.ApplySecondaryButton(cancelarButton);
 
             botoesPanel.Controls.Add(entrarButton);
             botoesPanel.Controls.Add(cancelarButton);
@@ -94,12 +119,14 @@ namespace AlasComercialERP.Forms
             CancelButton = cancelarButton;
 
             container.Controls.Add(tituloLabel, 0, 0);
-            container.Controls.Add(usuarioLabel, 0, 1);
-            container.Controls.Add(usuarioTextBox, 0, 2);
-            container.Controls.Add(senhaLabel, 0, 3);
-            container.Controls.Add(senhaTextBox, 0, 4);
-            container.Controls.Add(erroLabel, 0, 5);
-            container.Controls.Add(botoesPanel, 0, 6);
+            container.Controls.Add(subtituloLabel, 0, 1);
+            container.Controls.Add(usuarioLabel, 0, 2);
+            container.Controls.Add(usuarioTextBox, 0, 3);
+            container.Controls.Add(senhaLabel, 0, 4);
+            container.Controls.Add(senhaTextBox, 0, 5);
+            container.Controls.Add(capsLockLabel, 0, 6);
+            container.Controls.Add(erroLabel, 0, 7);
+            container.Controls.Add(botoesPanel, 0, 8);
 
             Controls.Add(container);
         }
@@ -108,6 +135,11 @@ namespace AlasComercialERP.Forms
         {
             base.OnShown(e);
             usuarioTextBox.Focus();
+        }
+
+        private void AtualizarAvisoCapsLock()
+        {
+            capsLockLabel.Text = Control.IsKeyLocked(Keys.CapsLock) ? "Caps Lock está ativado." : string.Empty;
         }
 
         private static Label CriarLabel(string texto)
@@ -153,7 +185,8 @@ namespace AlasComercialERP.Forms
 
             if (string.IsNullOrWhiteSpace(usuarioTextBox.Text) || string.IsNullOrWhiteSpace(senhaTextBox.Text))
             {
-                erroLabel.Text = "Informe usuario e senha.";
+                erroLabel.Text = string.IsNullOrWhiteSpace(usuarioTextBox.Text) ? "Informe o usuário." : "Informe a senha.";
+                (string.IsNullOrWhiteSpace(usuarioTextBox.Text) ? usuarioTextBox : senhaTextBox).Focus();
                 return;
             }
 
@@ -167,7 +200,7 @@ namespace AlasComercialERP.Forms
 
                 if (usuario == null)
                 {
-                    erroLabel.Text = "Usuario ou senha invalidos.";
+                    erroLabel.Text = "Usuário ou senha incorretos. Verifique e tente novamente.";
                     senhaTextBox.SelectAll();
                     senhaTextBox.Focus();
                     return;
@@ -179,7 +212,7 @@ namespace AlasComercialERP.Forms
             }
             catch (Exception)
             {
-                erroLabel.Text = "Nao foi possivel conectar ao banco de dados.";
+                erroLabel.Text = "Sem conexão com o banco. Verifique se o SQL Server está em execução.";
             }
             finally
             {
