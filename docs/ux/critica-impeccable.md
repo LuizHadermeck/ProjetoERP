@@ -121,3 +121,35 @@ A estrutura está certa e o código é organizado (tema central em `UiTema`, car
 - **Identidade preservada (refinamento, não redesign):** sidebar escura + teal. Só o tom do teal escureceu (`#009688` → `#00796B`) para passar no contraste AA com texto branco.
 - **Fluxo documentado preservado:** os botões Novo / Salvar / Alterar / Excluir continuam existindo (o PDF da disciplina os descreve). O que muda é o estado que habilita cada um. "Listar" virou "Atualizar".
 - **Fora do escopo** (exigem decisão de produto): exportar relatórios, bloquear a edição de estoque no cadastro de produto, aviso de alterações não salvas ao trocar de linha.
+
+---
+
+## Status após as correções (branch `claude/stoic-brown-vl1qal`)
+
+Reavaliação feita com o mesmo método (revisão de design + renderização das telas com dados de demonstração e interações simuladas: validação inválida, cadastro, saída de estoque, fechar módulo).
+
+| # | Heurística | Antes | Depois | O que mudou |
+|---|---|---|---|---|
+| 1 | Visibilidade do status | 2 | 3 | Status não modal com resultado ("Saldo: 8 → 5 un."), modo novo/edição visível, item ativo fixo |
+| 2 | Correspondência com o mundo real | 2 | 3 | Acentuação, nomes no lugar de ids, "Início" |
+| 3 | Controle e liberdade | 2 | 3 | Esc cancela a edição e depois fecha o módulo; Fechar volta ao Início |
+| 4 | Consistência e padrões | 1 | 3 | Cor fixa, hierarquia de botões única, títulos no topo, cabeçalho único |
+| 5 | Prevenção de erros | 1 | 3 | Salvar/Alterar por modo (sem duplicatas), Saída bloqueada acima do saldo, quantidade mínima 1, validações |
+| 6 | Reconhecer em vez de lembrar | 2 | 3 | Busca, campos obrigatórios marcados, nomes legíveis |
+| 7 | Flexibilidade e eficiência | 1 | 3 | Ctrl+1..6, Ctrl+N, Ctrl+S, Ctrl+F, F5, Esc |
+| 8 | Estética e minimalismo | 2 | 3 | Sem cabeçalho duplicado, seleção suave, Início com dados reais |
+| 9 | Recuperação de erros | 2 | 3 | Erro no campo, mensagens com o que verificar e detalhe técnico separado |
+| 10 | Ajuda e documentação | 1 | 2 | Tooltips com atalhos, lista de atalhos no Início e em Sistema |
+| **Total** | | **16/40** | **29/40** | **Poor → Good (72%)** |
+
+| Achado | Situação |
+|---|---|
+| F1–F6, F8–F14, F16–F29 | corrigido |
+| F7 | parcialmente corrigido: Esc/Novo cancelam a edição; ainda não há aviso de alterações não salvas ao trocar de linha |
+| F15 | corrigido para CPF/CNPJ (quantidade de dígitos), telefone e e-mail; dígitos verificadores do CPF/CNPJ não são conferidos |
+| F30 (novo, P1) | corrigido: o "Fechar" dentro do módulo deixava o shell com o título do módulo e a área central vazia |
+
+### Limitações da verificação
+
+- As telas foram renderizadas com Mono/WinForms no Linux, não no Windows. Fontes, a largura de NumericUpDown e colunas ocultas em modo Fill aparecem diferente no Mono. Rode no Windows antes de entregar e gere novos prints para `docs/images/`.
+- Banco de dados substituído por dados em memória: não foi testado contra o SQL Server real.
