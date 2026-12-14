@@ -70,7 +70,7 @@ namespace AlasComercialERP.Forms
             this.lblSubtitulo.Name = "lblSubtitulo";
             this.lblSubtitulo.Size = new System.Drawing.Size(330, 17);
             this.lblSubtitulo.TabIndex = 1;
-            this.lblSubtitulo.Text = "Controle entradas, saidas e saldos dos produtos";
+            this.lblSubtitulo.Text = "Registre entradas e saídas e acompanhe os saldos dos produtos";
             // 
             // lblTitulo
             // 
@@ -135,7 +135,7 @@ namespace AlasComercialERP.Forms
             // 
             this.lblEstoqueAtualValor.AutoSize = true;
             this.lblEstoqueAtualValor.Font = new System.Drawing.Font("Segoe UI Semibold", 28F, System.Drawing.FontStyle.Bold);
-            this.lblEstoqueAtualValor.Location = new System.Drawing.Point(18, 164);
+            this.lblEstoqueAtualValor.Location = new System.Drawing.Point(18, 178);
             this.lblEstoqueAtualValor.Name = "lblEstoqueAtualValor";
             this.lblEstoqueAtualValor.Size = new System.Drawing.Size(45, 51);
             this.lblEstoqueAtualValor.TabIndex = 6;
@@ -145,18 +145,18 @@ namespace AlasComercialERP.Forms
             // 
             this.lblEstoqueAtual.AutoSize = true;
             this.lblEstoqueAtual.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblEstoqueAtual.Location = new System.Drawing.Point(18, 143);
+            this.lblEstoqueAtual.Location = new System.Drawing.Point(18, 157);
             this.lblEstoqueAtual.Name = "lblEstoqueAtual";
             this.lblEstoqueAtual.Size = new System.Drawing.Size(88, 17);
             this.lblEstoqueAtual.TabIndex = 5;
-            this.lblEstoqueAtual.Text = "Estoque atual";
+            this.lblEstoqueAtual.Text = "Saldo atual";
             // 
             // numQuantidade
             // 
             this.numQuantidade.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.numQuantidade.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.numQuantidade.Location = new System.Drawing.Point(21, 104);
+            this.numQuantidade.Location = new System.Drawing.Point(21, 118);
             this.numQuantidade.Maximum = new decimal(new int[] {
             1000000,
             0,
@@ -171,7 +171,7 @@ namespace AlasComercialERP.Forms
             // 
             this.lblQuantidade.AutoSize = true;
             this.lblQuantidade.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblQuantidade.Location = new System.Drawing.Point(18, 84);
+            this.lblQuantidade.Location = new System.Drawing.Point(18, 98);
             this.lblQuantidade.Name = "lblQuantidade";
             this.lblQuantidade.Size = new System.Drawing.Size(79, 17);
             this.lblQuantidade.TabIndex = 3;
@@ -184,7 +184,7 @@ namespace AlasComercialERP.Forms
             this.cboProduto.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboProduto.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cboProduto.FormattingEnabled = true;
-            this.cboProduto.Location = new System.Drawing.Point(21, 43);
+            this.cboProduto.Location = new System.Drawing.Point(21, 57);
             this.cboProduto.Name = "cboProduto";
             this.cboProduto.Size = new System.Drawing.Size(294, 25);
             this.cboProduto.TabIndex = 2;
@@ -193,7 +193,7 @@ namespace AlasComercialERP.Forms
             // 
             this.lblProduto.AutoSize = true;
             this.lblProduto.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblProduto.Location = new System.Drawing.Point(18, 23);
+            this.lblProduto.Location = new System.Drawing.Point(18, 37);
             this.lblProduto.Name = "lblProduto";
             this.lblProduto.Size = new System.Drawing.Size(56, 17);
             this.lblProduto.TabIndex = 1;
@@ -201,14 +201,14 @@ namespace AlasComercialERP.Forms
             // 
             // lblMovimentacao
             // 
-            this.lblMovimentacao.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.lblMovimentacao.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)));
             this.lblMovimentacao.AutoSize = true;
             this.lblMovimentacao.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
-            this.lblMovimentacao.Location = new System.Drawing.Point(17, 388);
+            this.lblMovimentacao.Location = new System.Drawing.Point(17, 12);
             this.lblMovimentacao.Name = "lblMovimentacao";
             this.lblMovimentacao.Size = new System.Drawing.Size(173, 20);
             this.lblMovimentacao.TabIndex = 0;
-            this.lblMovimentacao.Text = "Movimentacao de Estoque";
+            this.lblMovimentacao.Text = "Movimentação de estoque";
             // 
             // gridPanel
             // 
@@ -249,7 +249,7 @@ namespace AlasComercialERP.Forms
             this.lblProdutos.Name = "lblProdutos";
             this.lblProdutos.Size = new System.Drawing.Size(134, 20);
             this.lblProdutos.TabIndex = 0;
-            this.lblProdutos.Text = "Saldos de Produtos";
+            this.lblProdutos.Text = "Saldos de produtos";
             // 
             // actionPanel
             // 
@@ -284,7 +284,7 @@ namespace AlasComercialERP.Forms
             this.btnListar.Name = "btnListar";
             this.btnListar.Size = new System.Drawing.Size(101, 44);
             this.btnListar.TabIndex = 2;
-            this.btnListar.Text = "Listar";
+            this.btnListar.Text = "Atualizar";
             this.btnListar.UseVisualStyleBackColor = true;
             // 
             // btnSaida
@@ -295,7 +295,7 @@ namespace AlasComercialERP.Forms
             this.btnSaida.Name = "btnSaida";
             this.btnSaida.Size = new System.Drawing.Size(101, 44);
             this.btnSaida.TabIndex = 1;
-            this.btnSaida.Text = "Saida";
+            this.btnSaida.Text = "Saída";
             this.btnSaida.UseVisualStyleBackColor = true;
             // 
             // btnEntrada
