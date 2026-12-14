@@ -66,7 +66,7 @@ namespace AlasComercialERP.Forms
             this.lblSubtitulo.Name = "lblSubtitulo";
             this.lblSubtitulo.Size = new System.Drawing.Size(288, 17);
             this.lblSubtitulo.TabIndex = 1;
-            this.lblSubtitulo.Text = "Informacoes gerais e modulos do sistema";
+            this.lblSubtitulo.Text = "Informações do sistema, da sessão e atalhos de teclado";
             // 
             // lblTitulo
             // 
@@ -116,22 +116,22 @@ namespace AlasComercialERP.Forms
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtDescricao.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtDescricao.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtDescricao.Location = new System.Drawing.Point(25, 220);
+            this.txtDescricao.Location = new System.Drawing.Point(25, 300);
             this.txtDescricao.Multiline = true;
             this.txtDescricao.Name = "txtDescricao";
             this.txtDescricao.ReadOnly = true;
-            this.txtDescricao.Size = new System.Drawing.Size(550, 184);
+            this.txtDescricao.Size = new System.Drawing.Size(550, 104);
             this.txtDescricao.TabIndex = 9;
             // 
             // lblDescricao
             // 
             this.lblDescricao.AutoSize = true;
             this.lblDescricao.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold);
-            this.lblDescricao.Location = new System.Drawing.Point(22, 194);
+            this.lblDescricao.Location = new System.Drawing.Point(22, 274);
             this.lblDescricao.Name = "lblDescricao";
             this.lblDescricao.Size = new System.Drawing.Size(72, 19);
             this.lblDescricao.TabIndex = 8;
-            this.lblDescricao.Text = "Descricao";
+            this.lblDescricao.Text = "Descrição";
             // 
             // lblCopyrightValor
             // 
@@ -191,7 +191,7 @@ namespace AlasComercialERP.Forms
             this.lblVersao.Name = "lblVersao";
             this.lblVersao.Size = new System.Drawing.Size(52, 19);
             this.lblVersao.TabIndex = 2;
-            this.lblVersao.Text = "Versao";
+            this.lblVersao.Text = "Versão";
             // 
             // lblProdutoValor
             // 
@@ -276,7 +276,7 @@ namespace AlasComercialERP.Forms
             this.lblModulos.Name = "lblModulos";
             this.lblModulos.Size = new System.Drawing.Size(142, 20);
             this.lblModulos.TabIndex = 0;
-            this.lblModulos.Text = "Modulos principais";
+            this.lblModulos.Text = "Atalhos de teclado";
             // 
             // actionPanel
             // 
