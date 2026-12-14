@@ -80,7 +80,7 @@ namespace AlasComercialERP.Forms
             this.lblTitulo.Name = "lblTitulo";
             this.lblTitulo.Size = new System.Drawing.Size(124, 32);
             this.lblTitulo.TabIndex = 0;
-            this.lblTitulo.Text = "Relatorios";
+            this.lblTitulo.Text = "Relatórios";
             // 
             // summaryPanel
             // 
@@ -327,7 +327,7 @@ namespace AlasComercialERP.Forms
             this.MinimumSize = new System.Drawing.Size(900, 620);
             this.Name = "RelatoriosForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Relatorios";
+            this.Text = "Relatórios";
             this.headerPanel.ResumeLayout(false);
             this.headerPanel.PerformLayout();
             this.summaryPanel.ResumeLayout(false);
